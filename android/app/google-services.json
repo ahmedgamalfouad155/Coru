@@ -1,21 +1,21 @@
 {
   "project_info": {
-    "project_number": "1023067724764",
-    "project_id": "elearningapp-a7c79",
-    "storage_bucket": "elearningapp-a7c79.appspot.com"
+    "project_number": "22173469061",
+    "project_id": "freshly-374aa",
+    "storage_bucket": "freshly-374aa.firebasestorage.app"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:1023067724764:android:b61b7c4d260e9b23c24d19",
+        "mobilesdk_app_id": "1:22173469061:android:82e77654a484393438dcec",
         "android_client_info": {
-          "package_name": "com.example.elearning_app"
+          "package_name": "com.example.store"
         }
       },
       "oauth_client": [],
       "api_key": [
         {
-          "current_key": "AIzaSyCNbH-YT5YJB4CiHAD9RSAKG1rffsN1qVM"
+          "current_key": "AIzaSyCp88lSDftcHnAMC8sWaN4amgi7uEP3MD0"
         }
       ],
       "services": {
