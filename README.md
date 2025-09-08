@@ -59,8 +59,6 @@ Coru is a modern, fully functional mobile e-learning application developed as a 
 <img src="https://github.com/ahmedgamalfouad155/Coru/raw/main/12.png" width="200"/>
 </p>
 
-> 📌 You can add more screenshots inside the `screenshots/` folder and reference them here.
-
 ## 📂 Project Structure
 
 ```bash
