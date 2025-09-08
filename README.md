@@ -45,7 +45,18 @@ Coru is a modern, fully functional mobile e-learning application developed as a 
 ## 📷 Screenshots
 
 <p align="center">
-
+<img src="https://github.com/ahmedgamalfouad155/Coru/raw/main/1.png" width="200"/>
+<img src="https://github.com/ahmedgamalfouad155/Coru/raw/main/2.png" width="200"/>
+<img src="https://github.com/ahmedgamalfouad155/Coru/raw/main/3.png" width="200"/>
+<img src="https://github.com/ahmedgamalfouad155/Coru/raw/main/4.png" width="200"/>
+<img src="https://github.com/ahmedgamalfouad155/Coru/raw/main/5.png" width="200"/>
+<img src="https://github.com/ahmedgamalfouad155/Coru/raw/main/6.png" width="200"/>
+<img src="https://github.com/ahmedgamalfouad155/Coru/raw/main/7.png" width="200"/>
+<img src="https://github.com/ahmedgamalfouad155/Coru/raw/main/8.png" width="200"/>
+<img src="https://github.com/ahmedgamalfouad155/Coru/raw/main/9.png" width="200"/>
+<img src="https://github.com/ahmedgamalfouad155/Coru/raw/main/10.png" width="200"/>
+<img src="https://github.com/ahmedgamalfouad155/Coru/raw/main/11.png" width="200"/>
+<img src="https://github.com/ahmedgamalfouad155/Coru/raw/main/12.png" width="200"/>
 </p>
 
 > 📌 You can add more screenshots inside the `screenshots/` folder and reference them here.
