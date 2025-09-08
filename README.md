@@ -44,9 +44,9 @@ Coru is a modern, fully functional mobile e-learning application developed as a 
 
 ## 📷 Screenshots
 
-<img src="screenshots/home.png" width="250"/>
-<img src="screenshots/course_details.png" width="250"/>
-<img src="screenshots/chat.png" width="250"/>
+<p align="center">
+
+</p>
 
 > 📌 You can add more screenshots inside the `screenshots/` folder and reference them here.
 
