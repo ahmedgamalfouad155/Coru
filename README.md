@@ -2,6 +2,11 @@
 
 Coru is a modern, fully functional mobile e-learning application developed as a volunteer project. Inspired by leading online education platforms, Coru aims to deliver a seamless and engaging learning experience with interactive features, real-time communication, and a clean, responsive UI.
 
+## 📽️ Demo
+
+👉 [Click here to watch the demo](https://drive.google.com/file/d/1H6FEV41WgW3szvJpm7uvLPbqPo1IPgEW/view?usp=sharing)
+
+
 ## 🚀 Features
 
 - 🔐 **Secure Authentication**  
