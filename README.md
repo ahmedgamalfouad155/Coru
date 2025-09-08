@@ -49,9 +49,9 @@ Coru is a modern, fully functional mobile e-learning application developed as a 
 
 ```bash
 lib/
-├── core/           # Common utilities and constants
-├── models/         # Data models
-├── views/          # UI screens
-├── viewmodels/     # Business logic (MVVM)
-├── services/       # Firebase services
-└── main.dart       # App entry point
+├── core/          
+├── models/         
+├── views/          
+├── viewmodels/     
+├── services/     
+└── main.dart     
